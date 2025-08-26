@@ -1,10 +1,10 @@
 {
   "files": {
-    "main.js": "/nasa-picture-of-the-day/static/js/main.498201be.js",
-    "index.html": "/nasa-picture-of-the-day/index.html",
-    "main.498201be.js.map": "/nasa-picture-of-the-day/static/js/main.498201be.js.map"
+    "main.js": "/Nasa-Picture-of-the-Day/static/js/main.385f8ebf.js",
+    "index.html": "/Nasa-Picture-of-the-Day/index.html",
+    "main.385f8ebf.js.map": "/Nasa-Picture-of-the-Day/static/js/main.385f8ebf.js.map"
   },
   "entrypoints": [
-    "static/js/main.498201be.js"
+    "static/js/main.385f8ebf.js"
   ]
 }
