@@ -1,0 +1,10 @@
+{
+  "files": {
+    "main.js": "/nasa-picture-of-the-day/static/js/main.498201be.js",
+    "index.html": "/nasa-picture-of-the-day/index.html",
+    "main.498201be.js.map": "/nasa-picture-of-the-day/static/js/main.498201be.js.map"
+  },
+  "entrypoints": [
+    "static/js/main.498201be.js"
+  ]
+}
